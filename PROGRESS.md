@@ -13,3 +13,5 @@
 | 238 | [product-of-array-except-self](problems/arrays-hashing/0238-product-of-array-except-self) | arrays-hashing | Medium | 2026-11-24 | △ |  |
 | 128 | [longest-consecutive-sequence](problems/arrays-hashing/0128-longest-consecutive-sequence) | arrays-hashing | Medium | 2026-11-24 | △ | ⚪︎ |
 | 125 | [valid-palindrome](problems/two-pointers/0125-valid-palindrome) | two-pointers | Easy | 2026-11-26 | △ |  |
+| 167 | [two-sum-ii-input-array-is-sorted](problems/two-pointers/0167-two-sum-ii-input-array-is-sorted) | two-pointers | Medium | 2026-11-30 | | |
+| 15 | [3sum](problems/two-pointers/0015-3sum) | two-pointers | Medium | 2026-11-30 | | |
