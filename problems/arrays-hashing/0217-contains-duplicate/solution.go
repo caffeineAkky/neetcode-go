@@ -3,11 +3,6 @@
 package containsduplicate
 
 // TODO: NeetCodeでSubmitが通ったコードに置き換える
-import (
-	"strconv"
-	"strings"
-)
-
 func containsDuplicate(nums []int) bool {
 	set := make(map[int]bool, len(nums))
 
