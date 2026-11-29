@@ -12,7 +12,7 @@ function pickTest(start, end) {
         [array[i], array[j]] = [array[j], array[i]];
     }
 
-    return array.slice(0, testNumber);
+    return array.slice(0, testNumber).sort((a, b) => a - b);
 }
 
 const start = 1;
