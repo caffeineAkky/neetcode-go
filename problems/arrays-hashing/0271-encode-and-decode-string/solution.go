@@ -3,6 +3,11 @@
 package encodeanddecodestrings
 
 // TODO: NeetCodeでSubmitが通ったコードに置き換える
+import (
+	"strconv"
+	"strings"
+)
+
 type Solution struct{}
 
 func (s *Solution) Encode(strs []string) string {

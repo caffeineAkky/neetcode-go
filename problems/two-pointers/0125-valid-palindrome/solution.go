@@ -3,24 +3,24 @@
 package validpalindrome
 
 // TODO: NeetCodeでSubmitが通ったコードに置き換える
-func isPalindrome(s string) bool {
-	var sb strings.Builder
+// func isPalindrome(s string) bool {
+// 	var sb strings.Builder
 
-	for _, r := range s {
-		if unicode.IsLetter(r) || unicode.IsDigit(r) {
-			sb.WriteRune(unicode.ToLower(r))
-		}
-	}
-	cleaned := sb.String()
+// 	for _, r := range s {
+// 		if unicode.IsLetter(r) || unicode.IsDigit(r) {
+// 			sb.WriteRune(unicode.ToLower(r))
+// 		}
+// 	}
+// 	cleaned := sb.String()
 
-	length := len(cleaned)
-	for i := 0; i < length / 2; i++ {
-		if cleaned[i] != cleaned[length-1-i] {
-			return false
-		}
-	}
-	return true
-}
+// 	length := len(cleaned)
+// 	for i := 0; i < length / 2; i++ {
+// 		if cleaned[i] != cleaned[length-1-i] {
+// 			return false
+// 		}
+// 	}
+// 	return true
+// }
 
 func isPalindrome(s string) bool {
 	left, right := 0, len(s)-1
