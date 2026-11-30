@@ -15,3 +15,4 @@
 | 125 | [valid-palindrome](problems/two-pointers/0125-valid-palindrome) | two-pointers | Easy | 2026-11-26 | △ |  |
 | 167 | [two-sum-ii-input-array-is-sorted](problems/two-pointers/0167-two-sum-ii-input-array-is-sorted) | two-pointers | Medium | 2026-11-30 | | |
 | 15 | [3sum](problems/two-pointers/0015-3sum) | two-pointers | Medium | 2026-11-30 | | |
+| 11 | [container-with-most-water](problems/two-pointers/0011-container-with-most-water) | two-pointers | Medium | 2026-11-30 | | |
