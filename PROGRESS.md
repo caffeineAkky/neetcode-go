@@ -17,3 +17,4 @@
 | 15 | [3sum](problems/two-pointers/0015-3sum) | two-pointers | Medium | 2026-11-30 | | |
 | 11 | [container-with-most-water](problems/two-pointers/0011-container-with-most-water) | two-pointers | Medium | 2026-11-30 | | |
 | 121 | [best-time-to-buy-and-sell-stock](problems/sliding-window/0121-best-time-to-buy-and-sell-stock) | sliding-window | Easy | 2026-11-30 | | |
+| 3 | [longest-substring-without-repeating-characters](problems/sliding-window/0003-longest-substring-without-repeating-characters) | sliding-window | Medium | 2026-12-01 | | |
