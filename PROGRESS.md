@@ -24,3 +24,4 @@
 | 155 | [min-stack](problems/stack/0155-min-stack) | stack | Medium | 2026-12-02 | | |
 | 150 | [evaluate-reverse-polish-notation](problems/stack/0150-evaluate-reverse-polish-notation) | stack | Medium | 2026-12-02 | | |
 | 739 | [daily-temperatures](problems/stack/0739-daily-temperatures) | stack | Medium | 2026-12-03 | | |
+| 704 | [binary-search](problems/binary-search/0704-binary-search) | binary-search | Easy | 2026-12-03 | | |
