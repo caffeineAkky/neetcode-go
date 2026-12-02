@@ -22,3 +22,4 @@
 | 567 | [permulation-in-string](problems/sliding-window/0567-permulation-in-string) | sliding-window | Medium | 2026-12-02 | | |
 | 20 | [valid-parentheses](problems/stack/0020-valid-parentheses) | stack | Easy | 2026-12-02 | | |
 | 155 | [min-stack](problems/stack/0155-min-stack) | stack | Medium | 2026-12-02 | | |
+| 150 | [evaluate-reverse-polish-notation](problems/stack/0150-evaluate-reverse-polish-notation) | stack | Medium | 2026-12-02 | | |
