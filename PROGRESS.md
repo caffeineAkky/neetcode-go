@@ -18,7 +18,7 @@
 | 11 | [container-with-most-water](problems/two-pointers/0011-container-with-most-water) | two-pointers | Medium | 2026-11-30 | ⚪︎ | |
 | 121 | [best-time-to-buy-and-sell-stock](problems/sliding-window/0121-best-time-to-buy-and-sell-stock) | sliding-window | Easy | 2026-11-30 | × | |
 | 3 | [longest-substring-without-repeating-characters](problems/sliding-window/0003-longest-substring-without-repeating-characters) | sliding-window | Medium | 2026-12-01 | × | |
-| 424 | [longest-repeating-character-replacement](problems/sliding-window/0424-longest-repeating-character-replacement) | sliding-window | Medium | 2026-12-02 | | |
+| 424 | [longest-repeating-character-replacement](problems/sliding-window/0424-longest-repeating-character-replacement) | sliding-window | Medium | 2026-12-02 | × | |
 | 567 | [permulation-in-string](problems/sliding-window/0567-permulation-in-string) | sliding-window | Medium | 2026-12-02 | | |
 | 20 | [valid-parentheses](problems/stack/0020-valid-parentheses) | stack | Easy | 2026-12-02 | | |
 | 155 | [min-stack](problems/stack/0155-min-stack) | stack | Medium | 2026-12-02 | | |
