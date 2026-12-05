@@ -13,11 +13,11 @@
 | 238 | [product-of-array-except-self](problems/arrays-hashing/0238-product-of-array-except-self) | arrays-hashing | Medium | 2026-11-24 | △ |  |
 | 128 | [longest-consecutive-sequence](problems/arrays-hashing/0128-longest-consecutive-sequence) | arrays-hashing | Medium | 2026-11-24 | △ | ⚪︎ |
 | 125 | [valid-palindrome](problems/two-pointers/0125-valid-palindrome) | two-pointers | Easy | 2026-11-26 | △ |  |
-| 167 | [two-sum-ii-input-array-is-sorted](problems/two-pointers/0167-two-sum-ii-input-array-is-sorted) | two-pointers | Medium | 2026-11-30 | | |
-| 15 | [3sum](problems/two-pointers/0015-3sum) | two-pointers | Medium | 2026-11-30 | | |
-| 11 | [container-with-most-water](problems/two-pointers/0011-container-with-most-water) | two-pointers | Medium | 2026-11-30 | | |
-| 121 | [best-time-to-buy-and-sell-stock](problems/sliding-window/0121-best-time-to-buy-and-sell-stock) | sliding-window | Easy | 2026-11-30 | | |
-| 3 | [longest-substring-without-repeating-characters](problems/sliding-window/0003-longest-substring-without-repeating-characters) | sliding-window | Medium | 2026-12-01 | | |
+| 167 | [two-sum-ii-input-array-is-sorted](problems/two-pointers/0167-two-sum-ii-input-array-is-sorted) | two-pointers | Medium | 2026-11-30 | ⚪︎ | |
+| 15 | [3sum](problems/two-pointers/0015-3sum) | two-pointers | Medium | 2026-11-30 | × | |
+| 11 | [container-with-most-water](problems/two-pointers/0011-container-with-most-water) | two-pointers | Medium | 2026-11-30 | ⚪︎ | |
+| 121 | [best-time-to-buy-and-sell-stock](problems/sliding-window/0121-best-time-to-buy-and-sell-stock) | sliding-window | Easy | 2026-11-30 | × | |
+| 3 | [longest-substring-without-repeating-characters](problems/sliding-window/0003-longest-substring-without-repeating-characters) | sliding-window | Medium | 2026-12-01 | × | |
 | 424 | [longest-repeating-character-replacement](problems/sliding-window/0424-longest-repeating-character-replacement) | sliding-window | Medium | 2026-12-02 | | |
 | 567 | [permulation-in-string](problems/sliding-window/0567-permulation-in-string) | sliding-window | Medium | 2026-12-02 | | |
 | 20 | [valid-parentheses](problems/stack/0020-valid-parentheses) | stack | Easy | 2026-12-02 | | |
