@@ -13,11 +13,11 @@ func kokoEatingBananas(piles []int, h int) int {
 	}
 
 	for left < right {
-		middle := (left+right)/2
+		middle := (left + right) / 2
 		if canEat(piles, middle, h) {
 			right = middle
 		} else {
-			left = middle+1
+			left = middle + 1
 		}
 	}
 	return left
@@ -26,7 +26,7 @@ func kokoEatingBananas(piles []int, h int) int {
 func canEat(piles []int, k, h int) bool {
 	hours := 0
 	for _, p := range piles {
-		hours += (p+k-1) / k
+		hours += (p + k - 1) / k
 		if hours > h {
 			return false
 		}

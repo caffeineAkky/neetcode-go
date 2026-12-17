@@ -28,3 +28,5 @@
 | 74 | [search-a-2d-matrix](problems/binary-search/0074-search-a-2d-matrix) | binary-search | Medium | 2026-12-03 | | |
 | 875 | [koko-eating-bananas](problems/binary-search/0875-koko-eating-bananas) | binary-search | Medium | 2026-12-17 | | |
 | 153 | [find-minimum-in-rotated-sorted-array](problems/binary-search/0153-find-minimum-in-rotated-sorted-array) | binary-search | Medium | 2026-12-17 | | |
+| 33 | [search-in-rotated-sorted-array](problems/binary-search/0033-search-in-rotated-sorted-array) | binary-search | Medium | 2026-12-18 | | |
+| 206 | [reverse-linked-list](problems/linked-list/0206-reverse-linked-list) | linked-list | Easy | 2026-12-18 | | |
