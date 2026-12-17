@@ -5,7 +5,7 @@ package MinStack
 // TODO: NeetCodeでSubmitが通ったコードに置き換える
 type MinStack struct {
 	stack []int
-	ms []int
+	ms    []int
 }
 
 func Constructor() MinStack {

@@ -26,3 +26,5 @@
 | 739 | [daily-temperatures](problems/stack/0739-daily-temperatures) | stack | Medium | 2026-12-03 | × | |
 | 704 | [binary-search](problems/binary-search/0704-binary-search) | binary-search | Easy | 2026-12-03 | △ | |
 | 74 | [search-a-2d-matrix](problems/binary-search/0074-search-a-2d-matrix) | binary-search | Medium | 2026-12-03 | | |
+| 875 | [koko-eating-bananas](problems/binary-search/0875-koko-eating-bananas) | binary-search | Medium | 2026-12-17 | | |
+| 153 | [find-minimum-in-rotated-sorted-array](problems/binary-search/0153-find-minimum-in-rotated-sorted-array) | binary-search | Medium | 2026-12-17 | | |

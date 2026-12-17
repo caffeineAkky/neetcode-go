@@ -11,8 +11,8 @@ func isAnagram(s string, t string) bool {
 	cnt := [26]int{}
 
 	for i := 0; i < len(s); i++ {
-		cnt[s[i] - 'a']++
-		cnt[t[i] - 'a']--
+		cnt[s[i]-'a']++
+		cnt[t[i]-'a']--
 	}
 
 	return cnt == [26]int{}

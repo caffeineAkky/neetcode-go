@@ -17,4 +17,3 @@ func dailyTemperatures(temperatures []int) []int {
 	}
 	return res
 }
-

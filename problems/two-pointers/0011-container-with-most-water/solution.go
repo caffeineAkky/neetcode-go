@@ -3,8 +3,8 @@
 package maxArea
 
 // TODO: NeetCodeでSubmitが通ったコードに置き換える
-func (heights []int) int {
-	left, right := 0, len(heights) - 1
+func maxArea(heights []int) int {
+	left, right := 0, len(heights)-1
 	width := len(heights) - 1
 	res := 0
 

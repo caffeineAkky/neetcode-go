@@ -17,16 +17,16 @@ func threeSum(nums []int) [][]int {
 			continue
 		}
 		l := i + 1
-		r := len(nums)-1
+		r := len(nums) - 1
 		for l < r {
-			if nums[i] + nums[l] + nums[r] == 0 {
+			if nums[i]+nums[l]+nums[r] == 0 {
 				res = append(res, []int{nums[i], nums[l], nums[r]})
 				l++
 				r--
 				for l < r && nums[l] == nums[l-1] {
 					l++
 				}
-			} else if nums[i] + nums[l] + nums[r] < 0 {
+			} else if nums[i]+nums[l]+nums[r] < 0 {
 				l++
 			} else {
 				r--
@@ -35,4 +35,3 @@ func threeSum(nums []int) [][]int {
 	}
 	return res
 }
-

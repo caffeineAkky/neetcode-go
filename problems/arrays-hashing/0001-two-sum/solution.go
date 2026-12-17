@@ -7,7 +7,7 @@ func twoSum(nums []int, target int) []int {
 	seen := make(map[int]int)
 
 	for i, v := range nums {
-		if j, ok := seen[target - v]; ok {
+		if j, ok := seen[target-v]; ok {
 			return []int{j, i}
 		}
 		seen[v] = i
@@ -15,4 +15,3 @@ func twoSum(nums []int, target int) []int {
 
 	return nil
 }
-

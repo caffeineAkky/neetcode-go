@@ -4,6 +4,8 @@
   // --- Go拡張の言語サーバー(gopls)を止める ---
   // 赤波線・候補一覧・ホバー・定義ジャンプがまとめて消える
   "go.useLanguageServer": false,
+  // gopls を止めると、代わりに保存時に go build が走ってエラーを出す。これも止める
+  "go.buildOnSave": "off",
   "go.vetOnSave": "off",
   "go.lintOnSave": "off",
   "go.formatTool": "default",
@@ -30,6 +32,15 @@
   "problems.decorations.enabled": false,
   "workbench.editor.decorations.colors": false,
   "workbench.editor.decorations.badges": false,
+  // 念のため：どの拡張がエラーを出しても、波線とスクロールバーの印を透明にする
+  "workbench.colorCustomizations": {
+    "editorError.foreground": "#00000000",
+    "editorWarning.foreground": "#00000000",
+    "editorInfo.foreground": "#00000000",
+    "editorOverviewRuler.errorForeground": "#00000000",
+    "editorOverviewRuler.warningForeground": "#00000000",
+    "editorOverviewRuler.infoForeground": "#00000000"
+  },
 
   // --- 保存時の自動整形もしない（NeetCodeは整形しない）---
   "editor.formatOnSave": false,

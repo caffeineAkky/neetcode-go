@@ -6,7 +6,7 @@ package maxProfit
 func maxProfit(prices []int) int {
 	left, right, res := 0, 0, 0
 
-	for right < len(prices) - 1 {
+	for right < len(prices)-1 {
 		right++
 		if prices[left] >= prices[right] {
 			left = right

@@ -5,12 +5,12 @@ package topkfrequentelements
 // TODO: NeetCodeでSubmitが通ったコードに置き換える
 func topKFrequent(nums []int, k int) []int {
 	seen := make(map[int]int)
-	
+
 	for _, v := range nums {
 		seen[v]++
 	}
 
-	bucket := make([][]int, len(nums) + 1)
+	bucket := make([][]int, len(nums)+1)
 	for num, cnt := range seen {
 		bucket[cnt] = append(bucket[cnt], num)
 	}

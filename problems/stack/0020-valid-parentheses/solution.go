@@ -10,7 +10,7 @@ func isValid(s string) bool {
 
 	stack := []rune{}
 	pairs := map[rune]rune{')': '(', ']': '[', '}': '{'}
-	
+
 	for _, v := range s {
 		open, isClose := pairs[v]
 		if !isClose {
@@ -24,5 +24,3 @@ func isValid(s string) bool {
 	}
 	return len(stack) == 0
 }
-
-

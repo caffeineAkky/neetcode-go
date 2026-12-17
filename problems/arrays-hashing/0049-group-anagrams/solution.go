@@ -9,7 +9,7 @@ func groupAnagrams(strs []string) [][]string {
 	for _, str := range strs {
 		cnt := [26]int{}
 		for i := 0; i < len(str); i++ {
-			cnt[str[i] - 'a']++
+			cnt[str[i]-'a']++
 		}
 		seen[cnt] = append(seen[cnt], str)
 	}
