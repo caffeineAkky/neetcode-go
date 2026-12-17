@@ -2,6 +2,21 @@
 // https://leetcode.com/problems/reverse-linked-list/
 package reverselinkedlist
 
-// TODO: NeetCodeでSubmitが通ったコードに置き換える
-func reverseLinkedList() {
+type ListNode struct {
+ 	Val int
+    Next *ListNode
+}
+
+func reverseLinkedList(head *ListNode) *ListNode {
+	var prev *ListNode
+	curr := head
+
+	for curr != nil {
+		next := curr.Next
+		curr.Next = prev
+		prev = curr
+		curr = next
+	}
+
+	return prev
 }
