@@ -7,26 +7,24 @@ func kokoEatingBananas(piles []int, h int) int {
 	left, right := 1, 0
 
 	for _, v := range piles {
-		if v > right {
-			right = v
-		}
+		right = max(right, v)
 	}
 
 	for left < right {
-		middle := (left + right) / 2
-		if canEat(piles, middle, h) {
-			right = middle
+		mid := (right+left)/2 
+		if canFinish(piles, mid, h) {
+			right = mid
 		} else {
-			left = middle + 1
+			left = mid + 1
 		}
 	}
 	return left
 }
 
-func canEat(piles []int, k, h int) bool {
+func canFinish(piles []int, k, h int) bool {
 	hours := 0
 	for _, p := range piles {
-		hours += (p + k - 1) / k
+		hours += (p+k-1) / k
 		if hours > h {
 			return false
 		}
