@@ -3,8 +3,8 @@
 package reverselinkedlist
 
 type ListNode struct {
- 	Val int
-    Next *ListNode
+	Val  int
+	Next *ListNode
 }
 
 func reverseLinkedList(head *ListNode) *ListNode {
@@ -17,6 +17,5 @@ func reverseLinkedList(head *ListNode) *ListNode {
 		prev = curr
 		curr = next
 	}
-
 	return prev
 }

@@ -14,9 +14,9 @@
 | 128 | [longest-consecutive-sequence](problems/arrays-hashing/0128-longest-consecutive-sequence) | arrays-hashing | Medium | 2026-11-24 | △ | ⚪︎ |
 | 125 | [valid-palindrome](problems/two-pointers/0125-valid-palindrome) | two-pointers | Easy | 2026-11-26 | △ |  |
 | 167 | [two-sum-ii-input-array-is-sorted](problems/two-pointers/0167-two-sum-ii-input-array-is-sorted) | two-pointers | Medium | 2026-11-30 | ⚪︎ | |
-| 15 | [3sum](problems/two-pointers/0015-3sum) | two-pointers | Medium | 2026-11-30 | × | |
+| 15 | [3sum](problems/two-pointers/0015-3sum) | two-pointers | Medium | 2026-11-30 | × | ⚪︎ |
 | 11 | [container-with-most-water](problems/two-pointers/0011-container-with-most-water) | two-pointers | Medium | 2026-11-30 | ⚪︎ | |
-| 121 | [best-time-to-buy-and-sell-stock](problems/sliding-window/0121-best-time-to-buy-and-sell-stock) | sliding-window | Easy | 2026-11-30 | × | |
+| 121 | [best-time-to-buy-and-sell-stock](problems/sliding-window/0121-best-time-to-buy-and-sell-stock) | sliding-window | Easy | 2026-11-30 | × | ⚪︎ |
 | 3 | [longest-substring-without-repeating-characters](problems/sliding-window/0003-longest-substring-without-repeating-characters) | sliding-window | Medium | 2026-12-01 | × | |
 | 424 | [longest-repeating-character-replacement](problems/sliding-window/0424-longest-repeating-character-replacement) | sliding-window | Medium | 2026-12-02 | × | |
 | 567 | [permulation-in-string](problems/sliding-window/0567-permulation-in-string) | sliding-window | Medium | 2026-12-02 | △ | |
@@ -25,9 +25,9 @@
 | 150 | [evaluate-reverse-polish-notation](problems/stack/0150-evaluate-reverse-polish-notation) | stack | Medium | 2026-12-02 | ⚪︎ | |
 | 739 | [daily-temperatures](problems/stack/0739-daily-temperatures) | stack | Medium | 2026-12-03 | × | |
 | 704 | [binary-search](problems/binary-search/0704-binary-search) | binary-search | Easy | 2026-12-03 | △ | |
-| 74 | [search-a-2d-matrix](problems/binary-search/0074-search-a-2d-matrix) | binary-search | Medium | 2026-12-03 | | |
-| 875 | [koko-eating-bananas](problems/binary-search/0875-koko-eating-bananas) | binary-search | Medium | 2026-12-17 | | |
-| 153 | [find-minimum-in-rotated-sorted-array](problems/binary-search/0153-find-minimum-in-rotated-sorted-array) | binary-search | Medium | 2026-12-17 | | |
-| 33 | [search-in-rotated-sorted-array](problems/binary-search/0033-search-in-rotated-sorted-array) | binary-search | Medium | 2026-12-18 | | |
-| 206 | [reverse-linked-list](problems/linked-list/0206-reverse-linked-list) | linked-list | Easy | 2026-12-18 | | |
-| 21 | [merge-two-sorted-lists](problems/linked-list/0021-merge-two-sorted-lists) | linked-list | Easy | 2026-12-18 | | |
+| 74 | [search-a-2d-matrix](problems/binary-search/0074-search-a-2d-matrix) | binary-search | Medium | 2026-12-03 | △ | |
+| 875 | [koko-eating-bananas](problems/binary-search/0875-koko-eating-bananas) | binary-search | Medium | 2026-12-17 | × | ⚪︎ |
+| 153 | [find-minimum-in-rotated-sorted-array](problems/binary-search/0153-find-minimum-in-rotated-sorted-array) | binary-search | Medium | 2026-12-17 | × | |
+| 33 | [search-in-rotated-sorted-array](problems/binary-search/0033-search-in-rotated-sorted-array) | binary-search | Medium | 2026-12-18 | △ | |
+| 206 | [reverse-linked-list](problems/linked-list/0206-reverse-linked-list) | linked-list | Easy | 2026-12-18 | × | ⚪︎ |
+| 21 | [merge-two-sorted-lists](problems/linked-list/0021-merge-two-sorted-lists) | linked-list | Easy | 2026-12-18 | × | |

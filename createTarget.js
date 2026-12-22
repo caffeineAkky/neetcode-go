@@ -15,7 +15,7 @@ function pickTest(start, end) {
     return array.slice(0, testNumber).sort((a, b) => a - b);
 }
 
-const start = 1;
-const end = 9;
+const start = 10;
+const end = 27;
 
 console.log(pickTest(start, end));
