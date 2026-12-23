@@ -32,3 +32,4 @@
 | 206 | [reverse-linked-list](problems/linked-list/0206-reverse-linked-list) | linked-list | Easy | 2026-12-18 | × | ⚪︎ |
 | 21 | [merge-two-sorted-lists](problems/linked-list/0021-merge-two-sorted-lists) | linked-list | Easy | 2026-12-18 | × | |
 | 141 | [linked-list-cycle](problems/linked-list/0141-linked-list-cycle) | linked-list | Easy | 2026-12-24 | | |
+| 143 | [reorder-list](problems/linked-list/0143-reorder-list) | linked-list | Medium | 2026-12-24 | | |
