@@ -34,3 +34,9 @@
 | 141 | [linked-list-cycle](problems/linked-list/0141-linked-list-cycle) | linked-list | Easy | 2026-12-24 | | |
 | 143 | [reorder-list](problems/linked-list/0143-reorder-list) | linked-list | Medium | 2026-12-24 | | |
 | 19 | [remove-nth-node-from-end-of-list](problems/linked-list/0019-remove-nth-node-from-end-of-list) | linked-list | Medium | 2026-12-24 | | |
+| 146 | [lru-cache](problems/linked-list/0146-lru-cache) | linked-list | Medium | 2026-12-25 | | |
+| 226 | [invert-binary-tree](problems/trees/0226-invert-binary-tree) | trees | Easy | 2026-12-25 | | |
+| 104 | [maximum-depth-of-binary-tree](problems/trees/0104-maximum-depth-of-binary-tree) | trees | Easy | 2026-12-25 | | |
+| 543 | [diameter-of-binary-tree](problems/trees/0543-diameter-of-binary-tree) | trees | Easy | 2026-12-26 | | |
+| 100 | [same-tree](problems/trees/0100-same-tree) | trees | Easy | 2026-12-26 | | |
+| 572 | [subtree-of-another-tree](problems/trees/0572-subtree-of-another-tree) | trees | Easy | 2026-12-26 | | |
