@@ -40,3 +40,6 @@
 | 543 | [diameter-of-binary-tree](problems/trees/0543-diameter-of-binary-tree) | trees | Easy | 2026-12-26 | | |
 | 100 | [same-tree](problems/trees/0100-same-tree) | trees | Easy | 2026-12-26 | | |
 | 572 | [subtree-of-another-tree](problems/trees/0572-subtree-of-another-tree) | trees | Easy | 2026-12-26 | | |
+| 235 | [lowest-common-ancestor-of-a-binary-search-tree](problems/trees/0235-lowest-common-ancestor-of-a-binary-search-tree) | trees | Medium | 2026-12-27 | | |
+| 102 | [binary-tree-level-order-traversal](problems/trees/0102-binary-tree-level-order-traversal) | trees | Medium | 2026-12-27 | | |
+| 199 | [binary-tree-right-side-view](problems/trees/0199-binary-tree-right-side-view) | trees | Medium | 2026-12-27 | | |
